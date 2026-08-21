@@ -2,7 +2,7 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Hero from "../components/Hero.astro";
 import SectionHeader from "../components/SectionHeader.astro";
-import { SITE, API } from "../consts";
+import { SITE, API, EVENT_DATE_LABEL } from "../consts";
 import { getEventLocation } from "../lib/solsticio";
 
 const location = await getEventLocation();
@@ -45,12 +45,12 @@ const includes = [
 
 <BaseLayout
   title="Inscripción"
-  description="Inscríbete al II Seminario Internacional de Carreteras de Bajo Volumen de Tránsito. Tarifas para público general, estudiantes y modalidad virtual. 1 y 2 de octubre de 2026."
+  description={`Inscríbete al II Seminario Internacional de Carreteras de Bajo Volumen de Tránsito. Tarifas para público general, estudiantes y modalidad virtual. ${EVENT_DATE_LABEL}.`}
 >
   <Hero
     eyebrow="Preinscripción abierta"
     title="Asegura tu lugar<br/><span class='text-tertiary-fixed text-2xl md:text-4xl block mt-3'>en el seminario</span>"
-    subtitle={`Tres modalidades para acompañarnos los días 1 y 2 de octubre de 2026 en ${location.name}.`}
+    subtitle={`Tres modalidades para acompañarnos en el ${EVENT_DATE_LABEL} en ${location.name}.`}
     primaryCta={{ href: "#tarifas", label: "Ver tarifas" }}
     secondaryCta={{ href: "#formulario", label: "Inscribirme" }}
     image="/images/objetivo.jpg"
@@ -64,7 +64,7 @@ const includes = [
       <div class="flex items-center justify-center gap-2">
         <span class="material-symbols-outlined text-tertiary-fixed">calendar_today</span>
         <span class="font-label text-sm font-semibold uppercase tracking-wider"
-          >1 y 2 de octubre de 2026</span
+          >{EVENT_DATE_LABEL}</span
         >
       </div>
       <div class="flex items-center justify-center gap-2 text-center md:text-left">

@@ -4,6 +4,7 @@ import { SITE } from "../consts";
 import { getEventLocation } from "../lib/solsticio";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
+import DateChangeNotice from "../components/DateChangeNotice.astro";
 
 interface Props {
   title?: string;
@@ -31,8 +32,6 @@ const eventJsonLd = {
   "@type": "EducationEvent",
   name: SITE.name,
   description: SITE.description,
-  startDate: SITE.startDate,
-  endDate: SITE.endDate,
   eventAttendanceMode: "https://schema.org/MixedEventAttendanceMode",
   eventStatus: "https://schema.org/EventScheduled",
   location: {
@@ -127,6 +126,7 @@ const eventJsonLd = {
     />
   </head>
   <body class="bg-surface text-on-surface antialiased pt-24 md:pt-28">
+    <DateChangeNotice />
     <Header />
     <main>
       <slot />

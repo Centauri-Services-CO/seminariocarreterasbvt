@@ -7,7 +7,7 @@ excerpt: "Ya están habilitadas las inscripciones al II Seminario Internacional.
 author: "Equipo organizador"
 ---
 
-Nos complace anunciar la apertura oficial de las inscripciones al **II Seminario Internacional de Carreteras de Bajo Volumen de Tránsito**, que se realizará el **1 y 2 de octubre de 2026** en la Universidad de Medellín.
+Nos complace anunciar la apertura oficial de las inscripciones al **II Seminario Internacional de Carreteras de Bajo Volumen de Tránsito**, que se realizará en el **I semestre de 2027** en la Universidad de Medellín.
 
 ## Tarifas confirmadas
 

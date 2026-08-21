@@ -11,6 +11,7 @@ import News from "../components/News.astro";
 import NewsTicker from "../components/NewsTicker.astro";
 import OrganizerStrip from "../components/OrganizerStrip.astro";
 import SponsorsBar from "../components/SponsorsBar.astro";
+import { EVENT_DATE_LABEL } from "../consts";
 import {
   getEventLocation,
   getGalleryPhotos,
@@ -146,12 +147,12 @@ const heroStrip = territorioPhotos.length
 ---
 
 <BaseLayout
-  description="II Seminario Internacional de Carreteras de Bajo Volumen de Tránsito. 1 y 2 de octubre 2026 en la Universidad de Medellín. Inscríbete y conecta con expertos en infraestructura vial rural."
+  description={`II Seminario Internacional de Carreteras de Bajo Volumen de Tránsito. ${EVENT_DATE_LABEL} en la Universidad de Medellín. Inscríbete y conecta con expertos en infraestructura vial rural.`}
 >
   <NewsTicker />
   <!-- HERO con foto real de carretera -->
   <Hero
-    date={`1 y 2 de octubre 2026 · ${location.city}`}
+    date={`${EVENT_DATE_LABEL} · ${location.city}`}
     locationLabel={`${location.name} · ${location.venue}`}
     eyebrow="II edición"
     title={`II Seminario Internacional<br/><span class="text-tertiary-fixed text-2xl md:text-4xl block mt-3">de carreteras de bajo volumen de tránsito</span>`}
@@ -212,7 +213,7 @@ const heroStrip = territorioPhotos.length
         <div
           class="absolute -top-6 -left-6 bg-tertiary-container text-on-tertiary-container px-5 py-3 rounded-md font-label text-xs font-semibold uppercase tracking-widest shadow-brand"
         >
-          II Edición · 2026
+          II Edición · I semestre 2027
         </div>
       </div>
 
@@ -428,7 +429,7 @@ const heroStrip = territorioPhotos.length
       <SectionHeader
         eyebrow="Inversión"
         title="Inscríbete al seminario"
-        subtitle="Tres modalidades para acompañarnos los días 1 y 2 de octubre de 2026."
+        subtitle={`Tres modalidades para acompañarnos en el ${EVENT_DATE_LABEL}.`}
       />
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
         {

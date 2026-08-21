@@ -5,8 +5,6 @@ export const SITE = {
   description:
     "Espacio académico y técnico de la Universidad de Medellín que reúne expertos, entidades públicas, empresas y academia para compartir soluciones innovadoras en infraestructura vial de bajo volumen.",
   locale: "es-CO",
-  startDate: "2026-10-01",
-  endDate: "2026-10-02",
   location: {
     name: "Universidad de Medellín",
     venue: "Auditorio del bloque administrativo Héctor Ospina Botero",
@@ -25,6 +23,8 @@ export const SITE = {
     email: "seminariointernacional_lvr@udemedellin.edu.co",
   },
 };
+
+export const EVENT_DATE_LABEL = "I semestre 2027";
 
 export const NAV_LINKS = [
   { href: "/#objetivo", label: "Objetivo" },

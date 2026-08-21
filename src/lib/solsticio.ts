@@ -1,5 +1,5 @@
 import { marked } from "marked";
-import { API, SITE } from "../consts";
+import { API, EVENT_DATE_LABEL, SITE } from "../consts";
 import { cachedPerRequest } from "./request-cache";
 
 /**
@@ -54,6 +54,25 @@ function markdownBody(value: unknown): string {
 function renderMarkdown(md: string): string {
   if (!md.trim()) return "";
   return marked.parse(md, { async: false }) as string;
+}
+
+/** Evita publicar la fecha anterior mientras se actualiza el contenido remoto. */
+function normalizeEventDate(value: unknown): string {
+  if (typeof value !== "string") return "";
+
+  return value
+    .replace(
+      /en Medellín,?\s*octubre\s+1\s+y\s+2/gi,
+      `en Medellín durante el ${EVENT_DATE_LABEL}`,
+    )
+    .replace(
+      /los días\s+1\s+y\s+2\s+de\s+octubre\s+de\s+2026/gi,
+      `en el ${EVENT_DATE_LABEL}`,
+    )
+    .replace(
+      /1\s+y\s+2\s+de\s+octubre\s+de\s+2026/gi,
+      EVENT_DATE_LABEL,
+    );
 }
 
 export interface EventLocation {
@@ -356,18 +375,20 @@ export async function getNews(): Promise<NewsItem[]> {
       const category: NewsCategory = NEWS_CATEGORIES.includes(n.category) ?
         n.category :
         "anuncio";
-      const body = markdownBody(n.content) || markdownBody(n.body);
+      const body = normalizeEventDate(
+        markdownBody(n.content) || markdownBody(n.body),
+      );
 
       return {
         id: String(id),
         body,
         bodyHtml: renderMarkdown(body),
         data: {
-          title: n.title || "",
+          title: normalizeEventDate(n.title),
           date: new Date(n.date || n.publishedAt || Date.now()),
           category,
           tags: Array.isArray(n.tags) ? n.tags.map(String) : [],
-          excerpt: n.excerpt || "",
+          excerpt: normalizeEventDate(n.excerpt),
           cover: n.cover || n.coverUrl || undefined,
           author: n.author || n.authorName || undefined,
           draft: false,

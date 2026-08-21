@@ -7,7 +7,7 @@ excerpt: "La Universidad de Medellín anuncia oficialmente la segunda edición d
 author: "Universidad de Medellín"
 ---
 
-Tras el éxito de la primera edición, que reunió a más de 350 asistentes y 22 conferencistas nacionales e internacionales, la **Universidad de Medellín** anuncia oficialmente la realización de la **II edición** del seminario los días **1 y 2 de octubre de 2026**.
+Tras el éxito de la primera edición, que reunió a más de 350 asistentes y 22 conferencistas nacionales e internacionales, la **Universidad de Medellín** anuncia oficialmente la realización de la **II edición** del seminario en el **I semestre de 2027**.
 
 ## Lo que viene en esta edición
 
