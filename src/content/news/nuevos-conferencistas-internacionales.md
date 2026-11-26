@@ -3,7 +3,7 @@ title: "Confirmados los primeros conferencistas internacionales"
 date: 2026-04-10
 category: anuncio
 tags: [panelistas, internacional, agenda]
-excerpt: "Cuatro especialistas de Brasil, México, España y Estados Unidos confirmaron su participación en las conferencias magistrales de la edición 2026."
+excerpt: "Cuatro especialistas de Brasil, México, España y Estados Unidos confirmaron su participación en las conferencias magistrales de la edición 2027."
 author: "Comité académico"
 ---
 

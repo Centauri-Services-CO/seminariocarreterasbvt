@@ -13,7 +13,7 @@ const tickets = [
     price: "$500.000",
     priceNum: 500000,
     badge: "Presencial",
-    desc: `Acceso completo a las dos jornadas del seminario en ${location.city}.`,
+    desc: `Acceso completo a las tres jornadas del seminario en ${location.city}.`,
     highlight: true,
   },
   {
@@ -50,7 +50,7 @@ const includes = [
   <Hero
     eyebrow="Preinscripción abierta"
     title="Asegura tu lugar<br/><span class='text-tertiary-fixed text-2xl md:text-4xl block mt-3'>en el seminario</span>"
-    subtitle={`Tres modalidades para acompañarnos en el ${EVENT_DATE_LABEL} en ${location.name}.`}
+    subtitle={`Tres modalidades para acompañarnos los días ${EVENT_DATE_LABEL} en ${location.name}.`}
     primaryCta={{ href: "#tarifas", label: "Ver tarifas" }}
     secondaryCta={{ href: "#formulario", label: "Inscribirme" }}
     image="/images/objetivo.jpg"

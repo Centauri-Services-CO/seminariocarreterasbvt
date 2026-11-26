@@ -63,16 +63,18 @@ function normalizeEventDate(value: unknown): string {
   return value
     .replace(
       /en Medellín,?\s*octubre\s+1\s+y\s+2/gi,
-      `en Medellín durante el ${EVENT_DATE_LABEL}`,
+      `en Medellín los días ${EVENT_DATE_LABEL}`,
     )
     .replace(
       /los días\s+1\s+y\s+2\s+de\s+octubre\s+de\s+2026/gi,
-      `en el ${EVENT_DATE_LABEL}`,
+      `los días ${EVENT_DATE_LABEL}`,
     )
     .replace(
       /1\s+y\s+2\s+de\s+octubre\s+de\s+2026/gi,
       EVENT_DATE_LABEL,
-    );
+    )
+    .replace(/(?:en|durante)\s+el\s+I\s+semestre\s+de(?:l)?\s+2027/gi, `los días ${EVENT_DATE_LABEL}`)
+    .replace(/I\s+semestre\s+de(?:l)?\s+2027/gi, EVENT_DATE_LABEL);
 }
 
 export interface EventLocation {

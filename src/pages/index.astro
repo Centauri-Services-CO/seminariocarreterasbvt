@@ -156,7 +156,7 @@ const heroStrip = territorioPhotos.length
     locationLabel={`${location.name} · ${location.venue}`}
     eyebrow="II edición"
     title={`II Seminario Internacional<br/><span class="text-tertiary-fixed text-2xl md:text-4xl block mt-3">de carreteras de bajo volumen de tránsito</span>`}
-    subtitle="Dos jornadas de conferencias internacionales, paneles técnicos y muestra comercial sobre carreteras de bajo volumen de tránsito."
+    subtitle="Tres jornadas de conferencias internacionales, paneles técnicos y muestra comercial sobre carreteras de bajo volumen de tránsito."
     primaryCta={{ href: "/inscripcion", label: "Asegura tu cupo" }}
     secondaryCta={{ href: "#agenda", label: "Ver agenda" }}
     tertiaryCta={{ href: "/patrocinio", label: "Patrocinios" }}
@@ -213,7 +213,7 @@ const heroStrip = territorioPhotos.length
         <div
           class="absolute -top-6 -left-6 bg-tertiary-container text-on-tertiary-container px-5 py-3 rounded-md font-label text-xs font-semibold uppercase tracking-widest shadow-brand"
         >
-          II Edición · I semestre 2027
+          II Edición · 28-30 abril 2027
         </div>
       </div>
 
@@ -429,7 +429,7 @@ const heroStrip = territorioPhotos.length
       <SectionHeader
         eyebrow="Inversión"
         title="Inscríbete al seminario"
-        subtitle={`Tres modalidades para acompañarnos en el ${EVENT_DATE_LABEL}.`}
+        subtitle={`Tres modalidades para acompañarnos los días ${EVENT_DATE_LABEL}.`}
       />
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
         {
@@ -489,6 +489,42 @@ const heroStrip = territorioPhotos.length
   </section>
 
   <News />
+
+  <!-- PLANO de la muestra comercial -->
+  <section id="plano" class="py-16 md:py-20 bg-surface-container-low">
+    <div class="max-w-[1280px] mx-auto px-5 md:px-16">
+      <SectionHeader
+        eyebrow="Muestra comercial"
+        title="Plano de la muestra comercial"
+        subtitle="Stands de 4x4, 4x2 y 3x2 frente al Auditorio Héctor Ospina Botero, junto al registro del seminario."
+      />
+      <a
+        href="/images/plano-auditorio-2027.jpg"
+        target="_blank"
+        rel="noopener"
+        class="block max-w-5xl mx-auto"
+        aria-label="Ver plano de stands en tamaño completo"
+      >
+        <img
+          src="/images/plano-auditorio-2027.jpg"
+          alt="Plano de stands frente al Auditorio Héctor Ospina Botero, Universidad de Medellín"
+          width="1236"
+          height="848"
+          class="w-full h-auto rounded-lg border border-outline-variant bg-surface-container-lowest"
+          loading="lazy"
+        />
+      </a>
+      <div class="mt-8 text-center">
+        <a
+          href="/patrocinio#stands"
+          class="inline-flex items-center justify-center px-7 py-4 bg-primary text-on-primary font-label text-sm font-semibold uppercase rounded-md hover:bg-primary-container transition-colors"
+        >
+          Ver stands disponibles
+          <span class="material-symbols-outlined ml-2 text-base">arrow_forward</span>
+        </a>
+      </div>
+    </div>
+  </section>
 
   <!-- PATROCINIO CTA con foto stand -->
   <section class="relative py-20 md:py-24 overflow-hidden text-on-primary">

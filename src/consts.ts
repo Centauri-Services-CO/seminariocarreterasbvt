@@ -24,7 +24,7 @@ export const SITE = {
   },
 };
 
-export const EVENT_DATE_LABEL = "I semestre 2027";
+export const EVENT_DATE_LABEL = "28, 29 y 30 de abril de 2027";
 
 export const NAV_LINKS = [
   { href: "/#objetivo", label: "Objetivo" },
